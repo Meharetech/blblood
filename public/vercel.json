@@ -1,0 +1,15 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ],
+  "routes": [
+    { "handle": "filesystem" },
+    { "src": "/admin", "status": 200, "dest": "/index.html" },
+    { "src": "/admin/(.*)", "status": 200, "dest": "/index.html" },
+    { "src": "/(.*)", "dest": "/index.html" }
+  ],
+  "trailingSlash": false
+}
